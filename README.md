@@ -2,6 +2,5 @@
 
 https://adventofcode.com/2026/
 
-AOC used to be about trying out new languages, frameworks or paradigms.
-Now it's about programming without claude & friends.
- 
+AOC used to be about trying out new languages & frameworks.  
+Now it's about getting a bit of practice back.
